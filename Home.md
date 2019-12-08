@@ -11,7 +11,12 @@ Repository ini dibuat segabagai laporan tugas akhir dari mata kuliah Grafika Kom
 
 ***
 ### Potongan Gambar dari Game
-
+![Victory](https://raw.githubusercontent.com/juliuschris/Turbo-Drive/master/Foto/Victory.png)
+![TrackSelect](https://raw.githubusercontent.com/juliuschris/Turbo-Drive/master/Foto/TrackSelect.png)
+![MainMenu](https://raw.githubusercontent.com/juliuschris/Turbo-Drive/master/Foto/MainMenu.png)
+![GroundBase](https://raw.githubusercontent.com/juliuschris/Turbo-Drive/master/Foto/GroundBase.png)
+![CrossCountry](https://raw.githubusercontent.com/juliuschris/Turbo-Drive/master/Foto/CrossCountry.png)
+![CanyonRoad](https://raw.githubusercontent.com/juliuschris/Turbo-Drive/master/Foto/CanyonRoad.png)
 
 ***
 ### Deskripsi Game
