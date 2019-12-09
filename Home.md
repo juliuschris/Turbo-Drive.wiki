@@ -18,6 +18,9 @@ Repository ini dibuat segabagai laporan tugas akhir dari mata kuliah Grafika Kom
 ![CrossCountry](https://raw.githubusercontent.com/juliuschris/Turbo-Drive/master/Foto/CrossCountry.png)
 ![CanyonRoad](https://raw.githubusercontent.com/juliuschris/Turbo-Drive/master/Foto/CanyonRoad.png)
 
+### Video Demo
+[https://www.youtube.com/watch?v=rE2jZpLk4eo]
+
 ***
 ### Deskripsi Game
    Game ini merupakan game balapan mobil berjenis _PC Games_, atau dimainkan melalui PC. Game ini bergenre _Racing Game_. Karena game ini merupakan game balapan, game ini menuntut pemain untuk memiliki kemampuan mengemudi mobil yang baik. Game ini akan memacu adrenalin pemain untuk menjadi yang tercepat di lintasan.  Proses pembuatan game ini memanfaatkan Unity, yaitu sebuah game engine yang berbasis _cross-platform_. 
@@ -51,4 +54,4 @@ Repository ini dibuat segabagai laporan tugas akhir dari mata kuliah Grafika Kom
 * Dari segi Hardware :
   - Intel core i7 8750 @2.20Ghz RAM 8192MB
 
-link: https://www.youtube.com/watch?v=rE2jZpLk4eo
+
