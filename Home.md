@@ -43,10 +43,10 @@ https://www.youtube.com/watch?v=rE2jZpLk4eo
 * Dari segi sistem operasi:
   * windows 10
  
-
 * Software pendukung yang di gunakan:
-  * Unity 2018.4.11f1 untuk membuat game
+  * Unity untuk membuat game
   - Codeblocks sebagai editor
+  - Microsoft Visual Studio 2009
 
 * Dari segi bahasa pemograman :
   -  bahasa pemograman C# untuk pembuatan game Racing Cars
