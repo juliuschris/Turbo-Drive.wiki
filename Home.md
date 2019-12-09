@@ -50,3 +50,5 @@ Repository ini dibuat segabagai laporan tugas akhir dari mata kuliah Grafika Kom
 
 * Dari segi Hardware :
   - Intel core i7 8750 @2.20Ghz RAM 8192MB
+
+link: https://www.youtube.com/watch?v=rE2jZpLk4eo
