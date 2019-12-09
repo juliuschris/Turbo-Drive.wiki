@@ -19,7 +19,7 @@ Repository ini dibuat segabagai laporan tugas akhir dari mata kuliah Grafika Kom
 ![CanyonRoad](https://raw.githubusercontent.com/juliuschris/Turbo-Drive/master/Foto/CanyonRoad.png)
 
 ### Video Demo
-[https://www.youtube.com/watch?v=rE2jZpLk4eo]
+https://www.youtube.com/watch?v=rE2jZpLk4eo
 
 ***
 ### Deskripsi Game
